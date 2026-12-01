@@ -1,0 +1,19 @@
+{
+  "name": "playwright-qa-framework",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript end-to-end test framework using the Page Object Model, run against the public Sauce Demo practice site.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["playwright", "typescript", "e2e", "qa", "page-object-model"],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
